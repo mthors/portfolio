@@ -46,6 +46,17 @@ describe("Content Architecture & Project Schema", () => {
     expect(honda?.technologies).toContain("PostgreSQL");
   });
 
+  it("contains the Carboras Charcoal project with accurate metadata", () => {
+    const charcoal = getProjectBySlug("carboras-charcoal");
+    expect(charcoal).toBeDefined();
+    expect(charcoal?.title).toBe("Carboras Charcoal");
+    expect(charcoal?.image).toBe("/images/projects/charcoal.jpeg");
+    expect(charcoal?.liveUrl).toBe("https://charcoal.thorx.my.id");
+    expect(charcoal?.technologies).toContain("Next.js");
+    expect(charcoal?.technologies).toContain("React");
+    expect(charcoal?.technologies).toContain("Tailwind CSS");
+  });
+
   it("returns featured projects correctly", () => {
     const featured = getFeaturedProjects();
     expect(featured.length).toBeGreaterThan(0);

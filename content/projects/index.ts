@@ -107,6 +107,26 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://honda.thorx.my.id",
   },
+  {
+    slug: "carboras-charcoal",
+    title: "Carboras Charcoal",
+    category: "Web Application",
+    featured: true,
+    status: "active",
+    shortDescription:
+      "Responsive product website for an Indonesian coconut charcoal exporter, built with Next.js, React, and Tailwind CSS.",
+    description:
+      "A responsive web application built for Carboras Charcoal, an Indonesian coconut shell charcoal exporter. Developed with Next.js, React, TypeScript, and Tailwind CSS to present product specifications, origin and quality standards, OEM capabilities, a product gallery, and direct WhatsApp inquiry pathways across desktop and mobile devices.",
+    image: "/images/projects/charcoal.jpeg",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Responsive UI"],
+    highlights: [
+      "Responsive layout built for desktop, tablet, and mobile browsing",
+      "Dedicated sections covering product specifications, origin, quality standards, and OEM services",
+      "Product gallery and direct WhatsApp inquiry actions for export buyers",
+      "Built with Next.js, React, TypeScript, and Tailwind CSS for fast page loads",
+    ],
+    liveUrl: "https://charcoal.thorx.my.id",
+  },
 ];
 
 // Validate all projects at build time

@@ -97,6 +97,7 @@ describe("ProjectRail Component", () => {
     expect(screen.getAllByText(/Outsole Catalog/i)[0]).toBeInTheDocument();
     expect(screen.getAllByText(/Manufacturing IT & Systems Operations/i)[0]).toBeInTheDocument();
     expect(screen.getAllByText(/Honda Satrya Dealer Group/i)[0]).toBeInTheDocument();
+    expect(screen.getAllByText(/Carboras Charcoal/i)[0]).toBeInTheDocument();
   });
 
   it("renders primary accessible cards and clone cards with inert/aria-hidden semantics", () => {
